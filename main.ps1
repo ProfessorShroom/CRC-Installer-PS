@@ -1,3 +1,4 @@
+## Copyright © Charlie Howard 2016-2026 All rights reserved
 #Download all assets
 $crcURL = "https://raw.githubusercontent.com/charliehoward/CRC-Installer-PS/master/assets/crc.bmp"
 $crcPath = "C:\Computer Repair Centre\crc.bmp"

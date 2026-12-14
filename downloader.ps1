@@ -1,3 +1,4 @@
+## Copyright © Charlie Howard 2016-2026 All rights reserved
 Set-ExecutionPolicy RemoteSigned -Force
 Remove-Item "C:\Computer Repair Centre" -Recurse -Force
 New-Item -ItemType directory -Path "C:\Computer Repair Centre\" | Out-Null

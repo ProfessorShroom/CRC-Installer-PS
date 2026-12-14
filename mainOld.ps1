@@ -1,3 +1,4 @@
+## Copyright © Charlie Howard 2016-2026 All rights reserved
 #Download all assets
 $sysPinURL = "https://raw.githubusercontent.com/charliehoward/CRC-Installer-PS/master/assets/sysPin.exe"
 $sysPinPath = "C:\Computer Repair Centre\sysPin.exe"
